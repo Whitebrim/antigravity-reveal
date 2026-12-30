@@ -10,6 +10,9 @@
 
 [English](README.md) · Русский
 
+<img width="270" height="183" alt="image" src="https://github.com/user-attachments/assets/4820eb43-b25f-4222-b938-49204861dec8" />
+<img width="522" height="400" alt="image" src="https://github.com/user-attachments/assets/c2ef0d00-e9c7-4e68-80dd-640297ad1443" />
+
 </div>
 
 ---
