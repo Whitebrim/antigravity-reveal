@@ -10,6 +10,9 @@ Native right-click **"Reveal in Explorer / Finder / File Manager"**, **"Open wit
 
 English · [Русский](README.ru.md)
 
+<img width="237" height="186" alt="image" src="https://github.com/user-attachments/assets/0da8f0a3-d68d-4c24-8c39-ca842175936b" />
+<img width="416" height="393" alt="image" src="https://github.com/user-attachments/assets/def73da2-7371-45cd-b7a4-183cdc785cd2" />
+
 </div>
 
 ---
