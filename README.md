@@ -6,7 +6,7 @@
 
 Native right-click **"Reveal in Explorer / Finder / File Manager"**, **"Open with Default App"**, and **"Copy Path"** for Antigravity chat file links — plus a quick-open **"Open →"** folder submenu for every chat in the sidebar.
 
-[![Release](https://img.shields.io/github/v/release/Whitebrim/antigravity-reveal?style=flat-square&color=3b82f6&label=release)](https://github.com/Whitebrim/antigravity-reveal/releases/latest)
+[![Release](https://img.shields.io/github/v/release/Whitebrim/antigravity-reveal?style=flat-square&color=3b82f6&sort=semver)](https://github.com/Whitebrim/antigravity-reveal/releases/latest)
 [![Zero Dependencies](https://img.shields.io/badge/dependencies-0%20npm%20packages-10b981?style=flat-square)](#installation)
 [![Context Overhead](https://img.shields.io/badge/context%20tokens-0-0ea5e9?style=flat-square)](#how-it-works)
 [![Platforms](https://img.shields.io/badge/platforms-Windows%20%7C%20macOS%20%7C%20Linux-6366f1?style=flat-square)](#installation)
