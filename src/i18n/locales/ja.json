@@ -1,0 +1,23 @@
+{
+  "reveal.win32": "エクスプローラーで表示",
+  "reveal.darwin": "Finder で表示",
+  "reveal.linux": "ファイルマネージャーで表示",
+  "file.openDefault": "既定のアプリで開く",
+  "file.openFolder": "フォルダーを開く",
+  "file.copyPath": "パスをコピー",
+  "file.copy": "コピー",
+  "chat.open": "開く",
+  "chat.projectFolder": "プロジェクトフォルダー ({name})",
+  "chat.projectFolderSimple": "プロジェクトフォルダー",
+  "chat.artifacts": "チャットの成果物",
+  "chat.scratch": "一時ファイル (scratch)",
+  "chat.uploaded": "アップロード済みファイル",
+  "chat.logs": "ログとトランスクリプト",
+  "chat.steps": "ツール出力",
+  "chat.tasks": "バックグラウンドタスク",
+  "chat.subagents": "サブエージェント",
+  "chat.browserSandbox": "ブラウザサンドボックス",
+  "chat.tempMedia": "メディアとスクリーンショット",
+  "chat.database": "会話データベース (.db)",
+  "chat.noFolders": "ローカルフォルダーはまだありません"
+}

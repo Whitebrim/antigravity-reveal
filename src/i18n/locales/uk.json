@@ -1,0 +1,23 @@
+{
+  "reveal.win32": "Показати у Провіднику",
+  "reveal.darwin": "Показати у Finder",
+  "reveal.linux": "Показати у файловому менеджері",
+  "file.openDefault": "Відкрити у програмі за замовчуванням",
+  "file.openFolder": "Відкрити папку",
+  "file.copyPath": "Копіювати шлях",
+  "file.copy": "Копіювати",
+  "chat.open": "Відкрити",
+  "chat.projectFolder": "Папка проєкту ({name})",
+  "chat.projectFolderSimple": "Папка проєкту",
+  "chat.artifacts": "Артефакти чату",
+  "chat.scratch": "Тимчасові файли (scratch)",
+  "chat.uploaded": "Завантажені файли",
+  "chat.logs": "Логи та транскрипт",
+  "chat.steps": "Виводи інструментів",
+  "chat.tasks": "Фонові задачі",
+  "chat.subagents": "Сабагенти",
+  "chat.browserSandbox": "Пісочниця браузера",
+  "chat.tempMedia": "Медіа та скриншоти",
+  "chat.database": "База чату (.db)",
+  "chat.noFolders": "Локальні папки ще не створені"
+}

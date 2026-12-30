@@ -1,0 +1,22 @@
+{
+  "name": "antigravity-reveal",
+  "version": "1.0.0",
+  "description": "Native right-click Reveal in Explorer/Finder, Open with Default App, Copy Path for Antigravity chat file links, and quick-open folder submenus for sidebar chats.",
+  "type": "module",
+  "private": true,
+  "license": "MIT",
+  "author": "Whitebrim",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Whitebrim/antigravity-reveal.git"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "start": "node src/mcp-entry.mjs",
+    "configure-launch": "node src/cli.mjs configure-launch",
+    "doctor": "node src/cli.mjs doctor"
+  }
+}

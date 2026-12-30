@@ -1,0 +1,23 @@
+{
+  "reveal.win32": "Mostrar no Explorador de Arquivos",
+  "reveal.darwin": "Mostrar no Finder",
+  "reveal.linux": "Mostrar no gerenciador de arquivos",
+  "file.openDefault": "Abrir com o aplicativo padrão",
+  "file.openFolder": "Abrir pasta",
+  "file.copyPath": "Copiar caminho",
+  "file.copy": "Copiar",
+  "chat.open": "Abrir",
+  "chat.projectFolder": "Pasta do projeto ({name})",
+  "chat.projectFolderSimple": "Pasta do projeto",
+  "chat.artifacts": "Artefatos do chat",
+  "chat.scratch": "Arquivos temporários (scratch)",
+  "chat.uploaded": "Arquivos enviados",
+  "chat.logs": "Logs e transcrição",
+  "chat.steps": "Saídas de ferramentas",
+  "chat.tasks": "Tarefas em segundo plano",
+  "chat.subagents": "Subagentes",
+  "chat.browserSandbox": "Sandbox do navegador",
+  "chat.tempMedia": "Mídia e capturas de tela",
+  "chat.database": "Banco de dados do chat (.db)",
+  "chat.noFolders": "Nenhuma pasta local ainda"
+}

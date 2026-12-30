@@ -1,0 +1,23 @@
+{
+  "reveal.win32": "在文件资源管理器中显示",
+  "reveal.darwin": "在访达中显示",
+  "reveal.linux": "在文件管理器中显示",
+  "file.openDefault": "使用默认应用打开",
+  "file.openFolder": "打开文件夹",
+  "file.copyPath": "复制路径",
+  "file.copy": "复制",
+  "chat.open": "打开",
+  "chat.projectFolder": "项目文件夹 ({name})",
+  "chat.projectFolderSimple": "项目文件夹",
+  "chat.artifacts": "对话产物",
+  "chat.scratch": "临时文件 (scratch)",
+  "chat.uploaded": "已上传文件",
+  "chat.logs": "日志与对话记录",
+  "chat.steps": "工具输出",
+  "chat.tasks": "后台任务",
+  "chat.subagents": "子代理",
+  "chat.browserSandbox": "浏览器沙箱",
+  "chat.tempMedia": "媒体与截图",
+  "chat.database": "对话数据库 (.db)",
+  "chat.noFolders": "暂无本地文件夹"
+}

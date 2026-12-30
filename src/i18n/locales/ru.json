@@ -1,0 +1,23 @@
+{
+  "reveal.win32": "Показать в проводнике",
+  "reveal.darwin": "Показать в Finder",
+  "reveal.linux": "Показать в файловом менеджере",
+  "file.openDefault": "Открыть в приложении по умолчанию",
+  "file.openFolder": "Открыть папку",
+  "file.copyPath": "Копировать путь",
+  "file.copy": "Копировать",
+  "chat.open": "Открыть",
+  "chat.projectFolder": "Папка проекта ({name})",
+  "chat.projectFolderSimple": "Папка проекта",
+  "chat.artifacts": "Артефакты чата",
+  "chat.scratch": "Временные файлы (scratch)",
+  "chat.uploaded": "Загруженные файлы",
+  "chat.logs": "Логи и транскрипт",
+  "chat.steps": "Выводы инструментов",
+  "chat.tasks": "Фоновые задачи",
+  "chat.subagents": "Сабагенты",
+  "chat.browserSandbox": "Песочница браузера",
+  "chat.tempMedia": "Медиа и скриншоты",
+  "chat.database": "База чата (.db)",
+  "chat.noFolders": "Локальные папки пока не созданы"
+}

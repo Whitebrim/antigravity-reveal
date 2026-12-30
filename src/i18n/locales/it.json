@@ -1,0 +1,23 @@
+{
+  "reveal.win32": "Mostra in Esplora file",
+  "reveal.darwin": "Mostra nel Finder",
+  "reveal.linux": "Mostra nel file manager",
+  "file.openDefault": "Apri con l'app predefinita",
+  "file.openFolder": "Apri cartella",
+  "file.copyPath": "Copia percorso",
+  "file.copy": "Copia",
+  "chat.open": "Apri",
+  "chat.projectFolder": "Cartella del progetto ({name})",
+  "chat.projectFolderSimple": "Cartella del progetto",
+  "chat.artifacts": "Artefatti della chat",
+  "chat.scratch": "File temporanei (scratch)",
+  "chat.uploaded": "File caricati",
+  "chat.logs": "Log e trascrizione",
+  "chat.steps": "Output degli strumenti",
+  "chat.tasks": "Attività in background",
+  "chat.subagents": "Subagenti",
+  "chat.browserSandbox": "Sandbox del browser",
+  "chat.tempMedia": "Media e screenshot",
+  "chat.database": "Database della chat (.db)",
+  "chat.noFolders": "Nessuna cartella locale ancora"
+}

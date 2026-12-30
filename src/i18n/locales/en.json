@@ -1,0 +1,23 @@
+{
+  "reveal.win32": "Reveal in File Explorer",
+  "reveal.darwin": "Reveal in Finder",
+  "reveal.linux": "Show in File Manager",
+  "file.openDefault": "Open with Default App",
+  "file.openFolder": "Open Folder",
+  "file.copyPath": "Copy Path",
+  "file.copy": "Copy",
+  "chat.open": "Open",
+  "chat.projectFolder": "Project Folder ({name})",
+  "chat.projectFolderSimple": "Project Folder",
+  "chat.artifacts": "Chat Artifacts",
+  "chat.scratch": "Scratch Files",
+  "chat.uploaded": "Uploaded Files",
+  "chat.logs": "Logs & Transcript",
+  "chat.steps": "Tool Outputs",
+  "chat.tasks": "Background Tasks",
+  "chat.subagents": "Subagents",
+  "chat.browserSandbox": "Browser Sandbox",
+  "chat.tempMedia": "Media & Screenshots",
+  "chat.database": "Conversation Database (.db)",
+  "chat.noFolders": "No local folders yet"
+}

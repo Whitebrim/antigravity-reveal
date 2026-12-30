@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "reveal-bridge": {
+      "command": "node",
+      "args": [
+        "${PLUGIN_ROOT}/src/mcp-entry.mjs"
+      ],
+      "env": {
+        "AGY_REVEAL_PLUGIN_DATA": "${PLUGIN_DATA}"
+      }
+    }
+  }
+}

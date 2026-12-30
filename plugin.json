@@ -1,0 +1,16 @@
+{
+  "name": "antigravity-reveal",
+  "displayName": "Antigravity Reveal",
+  "version": "1.0.0",
+  "description": "Native right-click Reveal in Explorer/Finder, Open with Default App, Copy Path for chat file links, and quick-open folder submenus for sidebar chats.",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "Whitebrim",
+    "url": "https://github.com/Whitebrim"
+  },
+  "homepage": "https://github.com/Whitebrim/antigravity-reveal",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Whitebrim/antigravity-reveal"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "reveal.win32": "在檔案總管中顯示",
+  "reveal.darwin": "在 Finder 中顯示",
+  "reveal.linux": "在檔案管理員中顯示",
+  "file.openDefault": "使用預設應用程式開啟",
+  "file.openFolder": "開啟資料夾",
+  "file.copyPath": "複製路徑",
+  "file.copy": "複製",
+  "chat.open": "開啟",
+  "chat.projectFolder": "專案資料夾 ({name})",
+  "chat.projectFolderSimple": "專案資料夾",
+  "chat.artifacts": "對話產物",
+  "chat.scratch": "暫存檔案 (scratch)",
+  "chat.uploaded": "已上傳檔案",
+  "chat.logs": "記錄與對話逐字稿",
+  "chat.steps": "工具輸出",
+  "chat.tasks": "背景工作",
+  "chat.subagents": "子代理",
+  "chat.browserSandbox": "瀏覽器沙箱",
+  "chat.tempMedia": "媒體與截圖",
+  "chat.database": "對話資料庫 (.db)",
+  "chat.noFolders": "尚無本機資料夾"
+}

@@ -1,0 +1,23 @@
+{
+  "reveal.win32": "파일 탐색기에서 표시",
+  "reveal.darwin": "Finder에서 보기",
+  "reveal.linux": "파일 관리자에서 표시",
+  "file.openDefault": "기본 앱으로 열기",
+  "file.openFolder": "폴더 열기",
+  "file.copyPath": "경로 복사",
+  "file.copy": "복사",
+  "chat.open": "열기",
+  "chat.projectFolder": "프로젝트 폴더 ({name})",
+  "chat.projectFolderSimple": "프로젝트 폴더",
+  "chat.artifacts": "채팅 아티팩트",
+  "chat.scratch": "임시 파일 (scratch)",
+  "chat.uploaded": "업로드된 파일",
+  "chat.logs": "로그 및 대화 기록",
+  "chat.steps": "도구 출력",
+  "chat.tasks": "백그라운드 작업",
+  "chat.subagents": "서브에이전트",
+  "chat.browserSandbox": "브라우저 샌드박스",
+  "chat.tempMedia": "미디어 및 스크린샷",
+  "chat.database": "대화 데이터베이스 (.db)",
+  "chat.noFolders": "로컬 폴더가 아직 없습니다"
+}
