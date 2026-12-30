@@ -350,6 +350,16 @@ export function installAntigravityRevealHook(config) {
       .replace(/\u23ce/g, 'Enter');
   }
 
+  function escapeNativeMenuLabel(label, id) {
+    const str = String(label ?? '');
+    // Electron/Win32 & GTK treat a single `&` as a keyboard mnemonic accelerator;
+    // escape `&` -> `&&` for our own injected items on non-macOS platforms.
+    if (config.platform !== 'darwin' && String(id || '').startsWith('agy-reveal-')) {
+      return str.replace(/&/g, '&&');
+    }
+    return str;
+  }
+
   function serializeForNativeMenu(items, callbacks, prefix = 'agy-m') {
     const out = [];
     for (let i = 0; i < items.length; i += 1) {
@@ -366,7 +376,7 @@ export function installAntigravityRevealHook(config) {
       const hasSub = Array.isArray(d.items) && d.items.length > 0;
       const entry = {
         id,
-        label: String(d.nativeLabel ?? d.label ?? ''),
+        label: escapeNativeMenuLabel(d.nativeLabel ?? d.label ?? '', id),
         type: hasSub
           ? 'submenu'
           : d.type && d.type !== 'item' && d.type !== 'label'

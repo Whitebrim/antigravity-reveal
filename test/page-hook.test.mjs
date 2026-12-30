@@ -234,6 +234,7 @@ test('page hook injects Open submenu directly after Split in sidebar chat contex
             { id: 'agy-reveal-ws-0', label: 'Папка проекта (demo)', path: 'C:\\Dev\\demo', mode: 'open' },
             { id: 'agy-reveal-sep-1', type: 'separator' },
             { id: 'agy-reveal-artifacts', label: 'Артефакты чата', path: 'C:\\brain\\123', mode: 'open' },
+            { id: 'agy-reveal-logs', label: 'Logs & Transcript', path: 'C:\\brain\\123\\logs', mode: 'open' },
           ],
         };
       }
@@ -297,7 +298,8 @@ test('page hook injects Open submenu directly after Split in sidebar chat contex
     const openSub = menu.find((x) => x.id === 'agy-reveal-chat-open');
     assert.equal(openSub.label, 'Открыть');
     assert.equal(openSub.type, 'submenu');
-    assert.equal(openSub.submenu.length, 3);
+    assert.equal(openSub.submenu.length, 4);
+    assert.equal(openSub.submenu[3].label, 'Logs && Transcript', 'Ampersand must be escaped for Win32/GTK native menus');
     assert.equal(bridgeOpens.length, 1);
     assert.equal(bridgeOpens[0].path, 'C:\\Dev\\demo');
     assert.equal(bridgeOpens[0].mode, 'open');
