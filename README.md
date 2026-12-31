@@ -21,15 +21,22 @@ English · [Русский](README.ru.md)
 
 <table>
   <tr>
-    <td align="center" valign="middle" width="40%">
-      <img src="https://github.com/user-attachments/assets/0da8f0a3-d68d-4c24-8c39-ca842175936b" width="237" alt="Right-click menu on a file or folder link in Antigravity chat" />
-      <br /><br />
-      <sub><b>Chat file &amp; folder link context menu</b></sub>
+    <td align="center" valign="middle" width="44%">
+      <img src="https://github.com/user-attachments/assets/ba7068b4-5fa0-42af-bbac-f3f273cbeaa3" width="280" alt="Right-click menu on a file link in Antigravity chat" />
+      <br />
+      <sub><b>Chat file link</b></sub>
     </td>
-    <td align="center" valign="middle" width="60%">
+    <td align="center" valign="middle" width="56%" rowspan="2">
       <img src="https://github.com/user-attachments/assets/def73da2-7371-45cd-b7a4-183cdc785cd2" width="416" alt="Sidebar chat context menu with Open folder submenu" />
       <br /><br />
       <sub><b>Sidebar chat «Open» folder submenu</b></sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" valign="middle">
+      <img src="https://github.com/user-attachments/assets/db589ff1-100e-4d10-9333-a8f9a56fc3af" width="280" alt="Right-click menu on a folder link in Antigravity chat" />
+      <br />
+      <sub><b>Chat folder link</b></sub>
     </td>
   </tr>
 </table>
@@ -51,9 +58,13 @@ Right-clicking a clickable file or folder link in Google Antigravity chat normal
 ### 1. Chat File & Folder Link Context Menu
 Right-click any clickable file or folder pill in Antigravity chat (native **Copy** and all existing items stay intact):
 
-- **Reveal in File Explorer** *(Windows)* · **Reveal in Finder** *(macOS)* · **Show in File Manager** *(Linux)* — highlights the file or folder in your OS file manager (automatically strips `#L10-L20` line anchors and handles WSL paths).
-- **Open with Default App** *(for files)* · **Open Folder** *(for folders)* — automatically detects whether the link points to a file or directory.
-- **Copy Path** — copies the clean native OS filesystem path to your clipboard.
+- **For files:**
+  - **Reveal in File Explorer** *(Windows)* · **Reveal in Finder** *(macOS)* · **Show in File Manager** *(Linux)* — highlights the file in your OS file manager (automatically strips `#L10-L20` line anchors and handles WSL paths).
+  - **Open with Default App** — opens the file in its default OS application.
+  - **Copy Path** — copies the clean native OS filesystem path to your clipboard.
+- **For folders:**
+  - **Open Folder** — opens the folder directly in Explorer / Finder / File Manager.
+  - **Copy Path** — copies the clean native OS folder path to your clipboard.
 
 ### 2. Sidebar Chat «Open» Folder Submenu
 Right-click any conversation in the left sidebar — right inside the **Copy / Fork / Split** section, an **Open →** submenu lists every existing folder for **that specific chat** (empty optional folders are hidden automatically):

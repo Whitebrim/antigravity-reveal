@@ -1,6 +1,6 @@
 {
   "name": "antigravity-reveal",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Native right-click Reveal in Explorer/Finder, Open with Default App, Copy Path for Antigravity chat file links, and quick-open folder submenus for sidebar chats.",
   "type": "module",
   "private": true,

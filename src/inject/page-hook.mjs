@@ -1,7 +1,7 @@
 import { loadAllLocales } from '../i18n/index.mjs';
 
 export const HOOK_GLOBAL_KEY = '__AGY_REVEAL_HOOK__';
-export const HOOK_VERSION = '1.0.0';
+export const HOOK_VERSION = '1.0.1';
 
 /**
  * Browser-side hook installer function. Serialized via `.toString()` and evaluated inside
@@ -415,6 +415,25 @@ export function installAntigravityRevealHook(config) {
       ? Boolean(inspectInfo.isDirectory)
       : /\/$/.test(cleanUri);
 
+    if (isDir) {
+      return [
+        {
+          id: 'agy-reveal-open-folder',
+          label: t('file.openFolder'),
+          onClick: () => {
+            void openOrRevealPath(displayPath || cleanUri, 'open');
+          },
+        },
+        {
+          id: 'agy-reveal-copy-path',
+          label: t('file.copyPath'),
+          onClick: () => {
+            void copyToClipboard(displayPath);
+          },
+        },
+      ];
+    }
+
     return [
       {
         id: 'agy-reveal-in-os',
@@ -425,7 +444,7 @@ export function installAntigravityRevealHook(config) {
       },
       {
         id: 'agy-reveal-open-default',
-        label: isDir ? t('file.openFolder') : t('file.openDefault'),
+        label: t('file.openDefault'),
         onClick: () => {
           void openOrRevealPath(displayPath || cleanUri, 'open');
         },

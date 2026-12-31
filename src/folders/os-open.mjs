@@ -155,6 +155,8 @@ export function buildOsOpenCommand(
 
   if (platform === 'win32') {
     const safeWinPath = cleanPath.replace(/"/g, '');
+    // IMPORTANT: Never set `windowsHide: true` when spawning `explorer.exe` —
+    // it passes SW_HIDE in STARTUPINFO, causing Windows Explorer to create invisible windows!
     if (mode === 'reveal') {
       return {
         command: 'explorer.exe',
@@ -162,7 +164,7 @@ export function buildOsOpenCommand(
         options: {
           detached: true,
           stdio: 'ignore',
-          windowsHide: true,
+          windowsHide: false,
           windowsVerbatimArguments: true,
         },
       };
@@ -173,7 +175,7 @@ export function buildOsOpenCommand(
       options: {
         detached: true,
         stdio: 'ignore',
-        windowsHide: true,
+        windowsHide: false,
       },
     };
   }

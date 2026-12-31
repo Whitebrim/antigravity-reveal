@@ -59,10 +59,12 @@ test('buildOsOpenCommand builds safe non-shell commands for win32, darwin, and l
   assert.equal(winReveal.command, 'explorer.exe');
   assert.deepEqual(winReveal.args, ['/select,"C:\\Users\\Brim\\a, b\\doc.txt"']);
   assert.equal(winReveal.options.windowsVerbatimArguments, true);
+  assert.equal(winReveal.options.windowsHide, false, 'explorer.exe must NOT use windowsHide: true (creates hidden windows)');
 
   const winOpen = buildOsOpenCommand('C:\\Users\\Brim\\dir', { mode: 'open', platform: 'win32' });
   assert.equal(winOpen.command, 'explorer.exe');
   assert.deepEqual(winOpen.args, ['C:\\Users\\Brim\\dir']);
+  assert.equal(winOpen.options.windowsHide, false, 'explorer.exe must NOT use windowsHide: true (creates hidden windows)');
 
   const macReveal = buildOsOpenCommand('/Users/brim/file.txt', { mode: 'reveal', platform: 'darwin' });
   assert.equal(macReveal.command, 'open');

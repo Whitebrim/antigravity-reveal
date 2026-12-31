@@ -221,6 +221,67 @@ test('page hook injects Reveal, Open Default/Folder, and Copy Path on chat file 
   }
 });
 
+test('page hook shows Open Folder + Copy Path (without Reveal) for folder links in chat', async () => {
+  const bridgeOpens = [];
+  const env = createMockEnvironment({
+    platform: 'win32',
+    locale: 'ru',
+    fetchHandler: async (url, init) => {
+      if (url.includes('/api/inspect-path')) {
+        return { ok: true, exists: true, isDirectory: true, fsPath: 'C:\\Dev\\my-repo' };
+      }
+      if (url.includes('/api/open-path')) {
+        bridgeOpens.push(JSON.parse(init.body));
+        return { ok: true };
+      }
+      return { ok: true };
+    },
+  });
+
+  try {
+    installAntigravityRevealHook({
+      globalKey: HOOK_GLOBAL_KEY,
+      version: '1.0.1',
+      bridgeUrl: 'http://127.0.0.1:44444',
+      token: 'tok',
+      platform: 'win32',
+      locales: loadAllLocales(),
+      watchdogMs: 20_000,
+    });
+
+    const folderBtn = new env.FakeElement('button', {
+      'data-uri': 'file:///c%3A/Dev/my-repo',
+    });
+    folderBtn.__reactFiber$1 = {
+      memoizedProps: {},
+      return: {
+        memoizedProps: {
+          nativeOnly: true,
+          children: null,
+          items: () => [{ id: 'copy', label: 'Копировать', onClick: () => {} }],
+        },
+        return: null,
+      },
+    };
+
+    const handler = env.listeners.get('contextmenu:true');
+    env.setNextPick('agy-reveal-open-folder');
+    handler({ target: folderBtn, preventDefault() {}, stopImmediatePropagation() {} });
+    await new Promise((r) => setTimeout(r, 20));
+
+    const menu = env.getLastMenu();
+    assert.deepEqual(
+      menu.map((x) => x.label || x.type),
+      ['Копировать', 'separator', 'Открыть папку', 'Копировать путь']
+    );
+    assert.equal(bridgeOpens.length, 1);
+    assert.equal(bridgeOpens[0].path, 'C:\\Dev\\my-repo');
+    assert.equal(bridgeOpens[0].mode, 'open');
+  } finally {
+    env.restore();
+  }
+});
+
 test('page hook injects Open submenu directly after Split in sidebar chat context menu', async () => {
   const bridgeOpens = [];
   const env = createMockEnvironment({
