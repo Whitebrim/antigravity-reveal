@@ -67,7 +67,7 @@ Right-click any clickable file or folder pill in Antigravity chat (native **Copy
   - **Copy Path** — copies the clean native OS folder path to your clipboard.
 
 ### 2. Sidebar Chat «Open» Folder Submenu
-Right-click any conversation in the left sidebar — right inside the **Copy / Fork / Split** section, an **Open →** submenu lists every existing folder for **that specific chat** (empty optional folders are hidden automatically):
+Right-click any conversation in the left sidebar — **or click its `⋯` menu button** — and right inside the **Copy / Fork / Split** section, an **Open →** submenu lists every existing folder for **that specific chat** (with matching native icons in the `⋯` dropdown; empty optional folders are hidden automatically):
 
 | Group | Menu Item | Location | Action |
 | :--- | :--- | :--- | :--- |

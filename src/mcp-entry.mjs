@@ -6,7 +6,7 @@ import { buildDisposeExpression, buildInstallExpression } from './inject/page-ho
 import { ensureLaunchersConfigured } from './launcher/index.mjs';
 
 const SERVER_NAME = 'antigravity-reveal';
-const SERVER_VERSION = '1.0.1';
+const SERVER_VERSION = '1.0.2';
 
 /**
  * Minimal zero-tool MCP Stdio server keep-alive.
